@@ -56,5 +56,3 @@ After creating schema, we need to push the schema:
 bash ```
 npm db:push
 ```
-
-Start From 03:05 Mins.
